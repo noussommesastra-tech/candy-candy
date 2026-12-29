@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <mask id="wm" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <rect x="262" y="322" width="500" height="380" rx="166" fill="#000" stroke="#000" stroke-width="30"/>
+      <g fill="none" stroke="#000" stroke-width="11" stroke-linecap="round"><path transform="translate(290 0) scale(0.5 1) translate(-290 0)" d="M 286 496 L 64 436 M 286 512 L 60 512 M 286 528 L 64 588"/><path transform="translate(1024 0) scale(-1 1) translate(290 0) scale(0.5 1) translate(-290 0)" d="M 286 496 L 64 436 M 286 512 L 60 512 M 286 528 L 64 588"/></g>
+    </mask>
+    <mask id="bm" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <g transform="translate(512 512) scale(0.4) translate(-531 -512)"><path d="M 698.4 289.9 A 290 290 0 1 0 698.4 734.1" stroke="#000" stroke-width="104" fill="none" stroke-linecap="round"/>
+    <path d="M 646.4 405.4 A 140 140 0 1 0 646.4 618.6" stroke="#000" stroke-width="84" fill="none" stroke-linecap="round"/>
+    <circle cx="786" cy="512" r="54" fill="#000"/></g>
+    </mask>
+  </defs>
+  <g transform="translate(512 512.6968888888889) scale(1.3937777777777778) rotate(-35) translate(-512 -512)" fill="#FFFFFF">
+    <g mask="url(#wm)"><path transform="translate(290 0) scale(0.5 1) translate(-290 0)" d="M 290 462 Q 180 436 72 356 L 104 396 L 62 434 L 100 473 L 58 512 L 100 551 L 62 590 L 104 628 L 72 668 Q 180 588 290 562 Z"/><path transform="translate(1024 0) scale(-1 1) translate(290 0) scale(0.5 1) translate(-290 0)" d="M 290 462 Q 180 436 72 356 L 104 396 L 62 434 L 100 473 L 58 512 L 100 551 L 62 590 L 104 628 L 72 668 Q 180 588 290 562 Z"/></g>
+    <rect x="262" y="322" width="500" height="380" rx="166" mask="url(#bm)"/>
+  </g>
+</svg>
