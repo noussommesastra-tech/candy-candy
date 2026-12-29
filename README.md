@@ -99,7 +99,10 @@ Symbol, monogram and lockups in SVG, PDF and PNG are in [`brand/`](brand/). The 
 are in the Brand Book.
 
 <p align="center">
-  <img src="brand/lockup/candy-candy-horizontal-colour.png" alt="Candy Candy logo" width="420">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/lockup/candy-candy-horizontal-colour-on-dark.png">
+    <img src="brand/lockup/candy-candy-horizontal-colour.png" alt="Candy Candy logo" width="420">
+  </picture>
 </p>
 
 ## Licence
